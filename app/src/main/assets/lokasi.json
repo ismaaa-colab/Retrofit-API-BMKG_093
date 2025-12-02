@@ -1,0 +1,157 @@
+[
+  {
+    "code": "53",
+    "name": "Nusa Tenggara Timur",
+    "kabupaten": [
+      {
+        "code": "53.06",
+        "name": "Ende",
+        "kecamatan": [
+          {
+            "code": "53.06.01",
+            "name": "Ende Utara",
+            "desa": [
+              { "code": "53.08.18.1001", "name": "Kota Raja" },
+              { "code": "53.08.18.1002", "name": "Kota Ratu" },
+              { "code": "53.08.18.1003", "name": "Roworena" },
+              { "code": "53.08.18.2005", "name": "Borokanda" },
+              { "code": "53.08.18.2006", "name": "Watusipi" },
+              { "code": "53.08.18.2008", "name": "Mbomba" },
+              { "code": "53.08.18.2009", "name": "Embundoa" },
+              { "code": "53.08.18.2010", "name": "Raterua" }
+            ]
+          },
+          {
+            "code": "53.06.02",
+            "name": "Ende Selatan",
+            "desa": [
+              { "code": "53.08.04.1004", "name": "Rukun Lima" },
+              { "code": "53.08.04.1003", "name": "Mbongawani" },
+              { "code": "53.08.04.1006", "name": "Paupanda" },
+              { "code": "53.06.02.1003", "name": "Tetandara" },
+              { "code": "53.08.04.1014", "name": "Tanjung" }
+            ]
+          },
+          {
+            "code": "53.06.03",
+            "name": "Ende Tengah",
+            "desa": [
+              { "code": "53.08.19.1002", "name": "Onekore" },
+              { "code": "53.08.19.1001", "name": "Potulando" },
+              { "code": "53.08.19.1003", "name": "Kelimutu" },
+              { "code": "53.08.19.1004", "name": "Paupire" }
+            ]
+          },
+          {
+            "code": "53.06.04",
+            "name": "Ende Timur",
+            "desa": [
+              { "code": "53.06.04.1001", "name": "Karang Selatan" },
+              { "code": "53.06.04.1002", "name": "Karang Tengah" },
+              { "code": "53.06.04.1003", "name": "Karang Barat" }
+            ]
+          },
+          {
+            "code": "53.06.05",
+            "name": "Ende Selatan",
+            "desa": [
+              { "code": "53.06.05.1001", "name": "Rukunahasa" },
+              { "code": "53.06.05.1002", "name": "Kaiwatu" }
+            ]
+          },
+          {
+            "code": "53.06.06",
+            "name": "Nangapanda",
+            "desa": [
+              { "code": "53.06.06.2001", "name": "Nangapanda" },
+              { "code": "53.06.06.2002", "name": "Ndorurea" },
+              { "code": "53.06.06.2003", "name": "Ekoae" }
+            ]
+          },
+          {
+            "code": "53.06.07",
+            "name": "Pulau Ende",
+            "desa": [
+              { "code": "53.06.07.2001", "name": "Rendorateru" },
+              { "code": "53.06.07.2002", "name": "Rendorateru Barat" }
+            ]
+          },
+          {
+            "code": "53.06.08",
+            "name": "Maurole",
+            "desa": [
+              { "code": "53.06.08.2001", "name": "Maurole" },
+              { "code": "53.06.08.2002", "name": "Koanara" }
+            ]
+          },
+          {
+            "code": "53.06.09",
+            "name": "Wolowaru",
+            "desa": [
+              { "code": "53.06.09.2001", "name": "Wolowaru" },
+              { "code": "53.06.09.2002", "name": "Nuabosi" },
+              { "code": "53.06.09.2003", "name": "Pora" }
+            ]
+          },
+          {
+            "code": "53.06.10",
+            "name": "Wolojita",
+            "desa": [
+              { "code": "53.06.10.2001", "name": "Wolojita" },
+              { "code": "53.06.10.2002", "name": "Nggorea" }
+            ]
+          },
+          {
+            "code": "53.06.11",
+            "name": "Detusoko",
+            "desa": [
+              { "code": "53.06.11.2001", "name": "Detusoko" },
+              { "code": "53.06.11.2002", "name": "Wolotopo" }
+            ]
+          },
+          {
+            "code": "53.06.12",
+            "name": "Lio Timur",
+            "desa": [
+              { "code": "53.06.12.2001", "name": "Lise" },
+              { "code": "53.06.12.2002", "name": "Sukutokan" }
+            ]
+          },
+          {
+            "code": "53.06.13",
+            "name": "Kelimutu",
+            "desa": [
+              { "code": "53.06.13.2001", "name": "Pemo" },
+              { "code": "53.06.13.2002", "name": "Waturaka" },
+              { "code": "53.06.13.2003", "name": "Koanaga" }
+            ]
+          },
+          {
+            "code": "53.06.14",
+            "name": "Ndona Timur",
+            "desa": [
+              { "code": "53.06.14.2001", "name": "Ndona" },
+              { "code": "53.06.14.2002", "name": "Lia" }
+            ]
+          },
+          {
+            "code": "53.06.15",
+            "name": "Wewaria",
+            "desa": [
+              { "code": "53.06.15.2001", "name": "Wewaria" },
+              { "code": "53.06.15.2002", "name": "Rukuata" }
+            ]
+          },
+          {
+            "code": "53.06.16",
+            "name": "Kota Baru",
+            "desa": [
+              { "code": "53.06.16.2001", "name": "Kotabaru" },
+              { "code": "53.06.16.2002", "name": "Kotabaru Timur" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
